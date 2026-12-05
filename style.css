@@ -2,3 +2,14 @@ body {
     font-family: 'Segoe UI', sans-serif;
     background-color: darkturquoise;
 }
+
+.stories {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.story {
+    text-align: center;
+}
