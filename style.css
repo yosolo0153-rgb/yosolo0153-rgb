@@ -43,7 +43,11 @@ header {
     width: 100px;
 }
 
-.button .white{
+.button:hover{
+    background-color: #636462;
+}
+
+.button2{
     background-color: #000000;
     color: rgb(255, 255, 255);
     font-size: 10px;
@@ -53,5 +57,25 @@ header {
     cursor: pointer;
     height: 45px;
     width: 100px;
+}
+
+.button2:hover{
+    background-color: #636462;;
+}
+
+.button3{
+    background-color: #121db6;
+    color: rgb(255, 255, 255);
+    font-size: 10px;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    height: 45px;
+    width: 100px;
+}
+
+.button2:hover{
+    background-color: #121875;;
 }
 
