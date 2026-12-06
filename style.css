@@ -98,7 +98,8 @@ header {
 .video {
   position: relative;
   width: 100%;
-  max-width: 800px;
+  height: auto;
+  display: block;
   aspect-ratio: 16 / 9;
 }
 .video iframe {
